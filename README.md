@@ -1,6 +1,7 @@
 # Kim's Gadgets
 
-**Kim's Gadgets** is a simple e‑commerce landing page showcasing quality used and new tech devices — iPhones, Samsung phones, laptops, PS5 consoles, everyday gadgetsand phone and laptop accesories.  
+**Kim's Gadgets** is a simple e‑commerce landing page showcasing quality used and new tech devices — iPhones, Samsung phones, laptops, PS5 consoles, everyday gadgets and phone and laptop accesories. 
+We have Ssds, phone and laptop batteries , laptop screens, microphones , cameras and Cables.
 The site emphasizes trust, convenience, transparency, and after‑sales support.
 
 ---
