@@ -23,4 +23,4 @@ The site emphasizes trust, convenience, transparency, and after‑sales support.
   
 ## Under dev
  - Order any specific gadget from the site
-request custom product
+request custom product and get response whether the item will be available.
