@@ -24,3 +24,4 @@ The site emphasizes trust, convenience, transparency, and after‑sales support.
 ## Under dev
  - Order any specific gadget from the site
 request custom product and get response whether the item will be available.
+A section where tech enthusiasts can discuss the best products to use , give new updates on gadgets available in the market.
