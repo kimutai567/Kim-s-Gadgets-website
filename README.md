@@ -12,7 +12,9 @@ The site emphasizes trust, convenience, transparency, and after‑sales support.
 - **Why Us section** explaining the brand promise (tested devices, honest grading, support).
 - **Contact section** with WhatsApp integration for direct purchases.
 - **Responsive design** using modern fonts and clean layout.
-  All the gadgets should avalable.
+-  All the gadgets should be avalable.
+-  Uploads of new products available in the market
+  
 
 ---
 
