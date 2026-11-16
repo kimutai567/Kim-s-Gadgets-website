@@ -13,7 +13,8 @@ The site emphasizes trust, convenience, transparency, and after‑sales support.
 - **Contact section** with WhatsApp integration for direct purchases.
 - **Responsive design** using modern fonts and clean layout.
 -  All the gadgets should be avalable.
--  Uploads of new products available in the market
+-  Uploads of new products available in the market 
+- Gaming consoles with games
   
 
 ---
