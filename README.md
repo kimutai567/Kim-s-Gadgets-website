@@ -15,6 +15,7 @@ The site emphasizes trust, convenience, transparency, and after‑sales support.
 -  All the gadgets should be avalable.
 -  Uploads of new products available in the market 
 - Gaming consoles with games
+- Cctv cameras, Nikon and canon cameras 
   
 
 ---
@@ -25,6 +26,6 @@ The site emphasizes trust, convenience, transparency, and after‑sales support.
 - **Google Fonts
   
 ## Under dev
- - Order any specific gadget from the site
+ - Order any specific gadget from the site 
 request custom product and get response whether the item will be available.
 A section where tech enthusiasts can discuss the best products to use , give new updates on gadgets available in the market.
