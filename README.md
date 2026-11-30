@@ -15,7 +15,9 @@ The site emphasizes trust, convenience, transparency, and after‑sales support.
 -  All the gadgets should be avalable.
 -  Uploads of new products available in the market 
 - Gaming consoles with games
-- Cctv cameras, Nikon and canon cameras 
+- Cctv cameras, Nikon and canon cameras .
+- quality sound systems .
+- Also recommendation to clients who are not very familiar with electronics.
   
 
 ---
